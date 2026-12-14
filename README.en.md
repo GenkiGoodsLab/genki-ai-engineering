@@ -4,7 +4,7 @@ An experimental toolkit for structured Codex workflows: development and audit pr
 
 ## Start here
 
-Read the [original Spanish documentation](README.md) for installation, profile selection and recovery. The repository is now public, but licensing is pending confirmation. Review the installer before running it: it can replace global agent instructions and profile files. Use an isolated test environment first; preserve existing instructions and backups. Do not share private Codex session logs.
+Read the [original Spanish documentation](README.md) for installation, profile selection and recovery. The project is distributed under the [MIT license](LICENSE). Review the installer before running it: it can replace global agent instructions and profile files. Use an isolated test environment first; preserve existing instructions and backups. Do not share private Codex session logs.
 
 ## Project status
 
