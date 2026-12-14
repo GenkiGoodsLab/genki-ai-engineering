@@ -4,7 +4,7 @@ GENKI is an experimental Codex workflow toolkit. External adoption and performan
 
 ## Next milestones
 
-1. Confirm licensing and audit the full Git history for sensitive data.
+1. MIT licensing approved by the maintainer; audit the full Git history for sensitive data before release.
 2. Verify installation and rollback in isolated temporary CODEX_HOME directories on Windows and Linux; add automated regression tests.
 3. Provide a synthetic example project and a repeatable baseline-versus-GENKI evaluation with identical tasks, model settings and explicit quality checks.
 4. Publish anonymized aggregate results, including failures, cached and uncached input, output tokens and limitations. Never publish raw private logs.
