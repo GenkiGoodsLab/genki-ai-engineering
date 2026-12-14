@@ -1,10 +1,12 @@
 # GENKI AI Engineering System v1.1
 
+[English](README.en.md) · [Licencia MIT](LICENSE) · [Contribuir](CONTRIBUTING.md) · [Roadmap](docs/ROADMAP.md)
+
 GENKI reúne instrucciones globales, dos perfiles de Codex, cuatro skills propias y procedimientos de trabajo reutilizables. Cada proyecto conserva su propio `AGENTS.md` para arquitectura, datos, pruebas, aprobaciones y reglas de publicación. Los protocolos y las plantillas se consultan cuando la tarea los requiere.
 
 ## Instalar o actualizar
 
-Requiere Git, Codex y Node.js 20.1+ ya disponibles, además de acceso al repositorio privado. Usa la etiqueta para instalar una versión reproducible.
+Requiere Git, Codex y Node.js 20.1+ ya disponibles. Usa la etiqueta para instalar una versión reproducible.
 
 ```sh
 git clone https://github.com/GenkiGoodsLab/genki-ai-engineering.git
